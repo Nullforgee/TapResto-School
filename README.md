@@ -13,7 +13,7 @@ npm ci
 npm start
 ```
 
-Ouvrir [http://localhost:3000](http://localhost:3000). `npm run build` génère les fichiers de production dans `build/`.
+Ouvrir [http://localhost:3000/TapResto-School/](http://localhost:3000/TapResto-School/). `npm run build` génère les fichiers de production dans `build/`.
 
 ## Branches de l’équipe
 
